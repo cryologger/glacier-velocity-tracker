@@ -24,6 +24,12 @@ keywords:
   - tracker
   - low-cost
   - open-source
-license: GPL-3.0+
-version: 3.0.4
-date-released: '2026-02-27'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.10522852
+    description: Concept DOI for all versions of the Cryologger GVT
+license:
+  - GPL-3.0-only
+  - CC-BY-SA-4.0
+version: 3.1.0
+date-released: '2026-12-14'
