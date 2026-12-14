@@ -68,7 +68,7 @@ The first five Cryologger GVTs were field-tested over multi-year deployments on 
 <img src="Images/devon-helicopter.webp" width="49%" alt="Two people installing a Cryologger GVT on bare glacier ice beside a Canadian Coast Guard helicopter">
 <img src="Images/devon-belcher-buried.webp" width="49%" alt="A Cryologger GVT on Belcher Glacier almost completely buried by snow in May 2022">
 </p>
-<p align="center"><b>Figure 3.</b> Left: Installing a Cryologger GVT on Southeast 2 Glacier by helicopter, September 2021 (photo: A. Desmarais). Right: A Cryologger GVT on Belcher Glacier buried by snow during servicing, May 2022 (photo: B. Main).</p>
+<p align="center"><b>Figure 3.</b> Left: Installing a Cryologger GVT on Southeast 2 Glacier by helicopter, September 2021 (photo: A. Desmarais, Amundsen Science). Right: A Cryologger GVT on Belcher Glacier buried by snow during servicing, May 2022 (photo: B. Main).</p>
 
 In late summer 2021, three Cryologger GVTs were flown by helicopter from the Canadian Coast Guard research icebreaker CCGS <em>Amundsen</em> onto two tidewater outlets of Devon Ice Cap: two on Belcher Glacier, which accounts for more than half of the ice cap's calving losses, and one on Southeast 2 Glacier.
 
