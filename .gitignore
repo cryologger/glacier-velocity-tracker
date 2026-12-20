@@ -1,3 +1,11 @@
 # OS generated files #
 ######################
 .DS_Store
+
+# KiCad files #
+###############
+*-backups/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*.lck
