@@ -111,7 +111,7 @@ void displayBoot() {
   oled.print("Cryologger ");
   oled.print(uid);
   oled.setCursor(0, 10);
-  oled.print("SWVER:");
+  oled.print("FWVER:");
   oled.setCursor(42, 10);
   oled.print(FIRMWARE_VERSION);
   oled.setCursor(0, 20);

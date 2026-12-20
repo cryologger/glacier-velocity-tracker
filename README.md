@@ -1,4 +1,5 @@
-![License](https://img.shields.io/github/license/cryologger/glacier-velocity-tracker)
+[![Firmware: GPL-3.0](https://img.shields.io/badge/firmware-GPL--3.0-blue.svg)](LICENSE)
+[![Hardware: CC BY-SA 4.0](https://img.shields.io/badge/hardware-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 ![Release](https://img.shields.io/github/v/release/cryologger/glacier-velocity-tracker)
 ![Issues](https://img.shields.io/github/issues/cryologger/glacier-velocity-tracker)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10522852.svg)](https://doi.org/10.5281/zenodo.10522852)

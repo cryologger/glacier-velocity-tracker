@@ -1,8 +1,8 @@
 /*
   Title:      Cryologger - Glacier Velocity Tracker (GVT)
   Author:     Adam Garbo
-  Version:    3.1.0-rc1
-  Date:       September 23, 2026
+  Version:    3.1.0
+  Date:       December 20, 2026
   Copyright:  (C) Adam Garbo
   License:    GPLv3. See LICENSE file for more information.
 
@@ -40,9 +40,9 @@ char uid[20] = "GVT_26_TST";  // Default unique identifier (UID)
 // Daily mode parameters (only used if OPERATION_MODE == DAILY)
 #define DAILY_START_HOUR 17   // Logging start hour (UTC)
 #define DAILY_START_MINUTE 0  // Logging start minute (UTC)
-#define DAILY_STOP_HOUR 19    // Logging stop hour (UTC)
+#define DAILY_STOP_HOUR 20    // Logging stop hour (UTC)
 #define DAILY_STOP_MINUTE 0   // Logging stop minute (UTC)
-#define DAILY_INTERVAL 2      // Log every N days (1-30, 1 = every day)
+#define DAILY_INTERVAL 1      // Log every N days (1-30, 1 = every day)
 
 // Rolling mode parameters (only used if OPERATION_MODE == ROLLING)
 #define ROLLING_AWAKE_HOURS 1    // Awake period (hours)
@@ -88,7 +88,7 @@ char uid[20] = "GVT_26_TST";  // Default unique identifier (UID)
 // ----------------------------------------------------------------------------
 // Firmware & Hardware Versions
 // ----------------------------------------------------------------------------
-#define FIRMWARE_VERSION "3.1.0-rc1"
+#define FIRMWARE_VERSION "3.1.0"
 #define HARDWARE_VERSION "2.21"
 
 // ----------------------------------------------------------------------------
